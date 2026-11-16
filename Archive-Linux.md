@@ -107,6 +107,8 @@ Building and running MOHID on Linux and other Unix-like systems.
 - [Xen](Archive-Linux-Xen)
 - [Xen workshop](Archive-Linux-Xen-workshop) — On January 2009, we held a workshop lectured by Conexa on Xen servers. During the course of the workshop we learned about the specifications and the a…
 - [Yum](Archive-Linux-Yum) — Let us find nano, a nice little text editor
+- [Virtualization](Archive-Linux-Virtualization) — Virtualization in Maretec was used in two systems: Xen and VMWare
+- [SeaDAS](Archive-Linux-Seadas) — SeaDAS (SeaWiFS Data Analysis System) is a sattelite image processing package developed by GSFC/NASA.
 
 ## Short entries
 
@@ -146,8 +148,6 @@ cat> Hello World!
 
 #### See also
 
-- [dd](Archive-Linux-Dd)
-- [mkisofs](Archive-Linux-Mkisofs)
 
 ### DAP
 
@@ -292,7 +292,6 @@ Locate quickly finds you the files you're looking for.
 
 #### See also
 
-- [Sudo](Archive-Linux-Sudo)
 
 ### Time
 

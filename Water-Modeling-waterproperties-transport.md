@@ -34,7 +34,7 @@ Verify the options to compute transport processes:
        Too many keywords make it difficult to read the input files and
        to find errors.
 
-[Choose the model time step](Reference#choose-the-model-time-step)
+[Choose the model time step](Reference-Choose-the-model-time-step)
 
     1. In a 2D case choose a semi-implicit approach to compute the horizontal transport.
        In the 3D case, an explicit one must be chosen due to stability problems;

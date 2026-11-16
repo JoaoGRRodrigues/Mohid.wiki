@@ -13,6 +13,8 @@ Building and running MOHID on Linux and other Unix-like systems.
 - [Mohid facts](Building-Linux-Mohid-facts) — Linux is great to quickly get some trivia related with the MOHID software suite. These numbers contemplate only the MOHIDWater, MOHIDLand, MOHIDBase1…
 - [Mohid Makefile](Building-Linux-Mohid-makefile) — Following the makefile cross-platform, cross-compiler project methodology, we finally developped a sound makefile project for MOHID.
 - [MPI](Building-Linux-Mpi) — Is an acronym standing for Message Passing Interface. MPI are programing directives which allow a program to launch child processes in different nodes…
+- [Gcc](Building-Linux-Gcc)
+- [IncrementSizeOfStack](Building-Linux-Incrementsizeofstack)
 
 ## Short entries
 

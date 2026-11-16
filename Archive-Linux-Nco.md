@@ -2,7 +2,7 @@
 
 # NCO
 
-They are [netcdf](Archive-Linux-Netcdf) files averagers, concateners and renamer operators that act on a netcdf dataset [hyperslab](Reference#hyperslab) or an ensemble of netcdf datasets [hyperslabs](Reference#hyperslab).
+They are [netcdf](Archive-Linux-Netcdf) files averagers, concateners and renamer operators that act on a netcdf dataset [hyperslab](Reference-Hyperslab) or an ensemble of netcdf datasets [hyperslabs](Reference-Hyperslab).
 
 ## Installing
 

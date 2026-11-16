@@ -6,8 +6,8 @@ How the source code is organised and how to write, compile and debug it.
 
 ## Sections
 
-- [Build](Development-Build) (13 pages)
-- [Programming](Development-Programming) (41 pages)
+- [Build](Development-Build) (11 pages)
+- [Programming](Development-Programming) (38 pages)
 
 ## Pages
 

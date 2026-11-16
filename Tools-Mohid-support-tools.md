@@ -10,7 +10,7 @@ MOHID Water Modelling System has a large variety of support tools used to help c
 
 ### MOHID Automatic Running Tool (ART)
 
-- [ART](Reference-Art)
+- [ART](Tools-Art)
 
 ### MOHID GUI 2009
 
@@ -32,7 +32,7 @@ Old version of MOHID GUI (2009). No support is provided. Available at: [MOHID GU
 - [Fes2012](Reference-Fes2012)
 - [FilterBathymetry](Tools-Filterbathymetry)
 - [GenerateGrid](Tools-Generategrid)
-- [HydrodynamicAnalyser](Reference#hydrodynamicanalyser)
+- [HydrodynamicAnalyser](Reference-Hydrodynamicanalyser)
 - [InvertedBarometer](Tools-Invertedbarometer)
 - [Kml2Mohid](Development-Programming-Kml2mohid)
 - [NOAAnetcdfTOhdf5](Tools-Noaanetcdftohdf5)
@@ -72,7 +72,7 @@ Old version of MOHID GUI (2009). No support is provided. Available at: [MOHID GU
 
 - CoordTrans
 - [MohidReservoirOptimization](Tools#mohidreservoiroptimization)
-- [SWAT Link](Reference#swat-link)
+- [SWAT Link](Reference-Swat-link)
 
 ## Not developed by the MOHID team
 
@@ -83,6 +83,6 @@ Old version of MOHID GUI (2009). No support is provided. Available at: [MOHID GU
 - [Wiki](Archive-Web-Wiki)
 - [H5DUMP](Tools-H5dump)
 - [h5utils](Tools-H5utils)
-- [SeaDAS](Reference-Seadas)
+- [SeaDAS](Archive-Linux-Seadas)
 - [Notepadplus](Building-Windows-Notepadplus)
 

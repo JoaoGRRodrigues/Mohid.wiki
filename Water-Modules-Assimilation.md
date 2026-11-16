@@ -4,11 +4,11 @@
 
 ## Overview
 
-Module Assimilation is responsible for handling information used in [relaxation](Water-Relaxation) schemes. It mainly reads the reference fields and the relaxation coefficients fields used to relax the solution to the reference solution. The standard relaxation scheme implemented in MOHID follow the following equation:
+Module Assimilation is responsible for handling information used in [relaxation](Water-Relaxation) schemes. It mainly reads the reference fields and the relaxation coefficients fields used to relax the solution to the reference solution. The standard relaxation scheme implemented in MOHID follows the following equation:
 
 $\frac{\partial \phi}{\partial t} = \frac{\phi_{ref} - \phi}{\partial \tau}$
 
-where $\phi$ is the relaxed variable computed by the model, $\phi_{ref}$ is the reference solution and $\tau$ relaxation coefficient.
+where $\phi$ is the relaxed variable computed by the model, $\phi_{ref}$ is the reference solution and $\tau$ is the relaxation coefficient.
 
 [Module Hydrodynamic](Water-Modules-Hydrodynamic) and [Module WaterProperties](Water-Modules-Waterproperties) use this module to read and prepare the information. The relaxation algorithms are actually programmed in Module Hydrodynamic and Module WaterProperties, making Module Assimilation somewhat a "reading" module. This type of approach is normally used when [nesting models](Reference-Nesting-models) or using a climatological reference solution.
 
@@ -28,14 +28,14 @@ The reference field is a prescribed solution which is used to force the solution
 
 The [relaxation](Water-Relaxation) coefficients are used to define the *rate* at which the solution computed by the model is relaxed to the prescribed solution. The units of these coefficients are seconds.
 
-To generate in a easy way a relaxation coefficients file use the [AssimilationZones](Tools-Assimilationzones) tool.
+To easily generate a relaxation coefficients file, use the [AssimilationZones](Tools-Assimilationzones) tool.
 
 ## Other features
 
 ### Cold relaxation period
 
 - **COLD_RELAX_PERIOD**
-- *COLD_ORDER*
+- **COLD_ORDER**
 
 ### Outputs
 
@@ -43,61 +43,61 @@ To generate in a easy way a relaxation coefficients file use the [AssimilationZo
 
 ### Assimilation data file
 
-A property is identified by the [keyword](Input-Output-Keywords-Keywords) **NAME** inside a [block](Input-Output-Keywords-Blocks) delimited by the *<beginproperty>* and *<endproperty>* tags. The dimension of the property is specified by keyword **DIMENSION** (e.g. for a 3D property: ***DIMENSION  : 3***).
+A property is identified by the [keyword](Input-Output-Keywords-Keywords) **NAME** inside a [block](Input-Output-Keywords-Blocks) delimited by the *<beginproperty>* and *<endproperty>* tags. The dimension of the property is specified by keyword **DIMENSION** (e.g. for a 3D property: ***DIMENSION  : 3***).
 
 A reference field is defined inside a block delimited by the *<<begin_field>>* and *<<end_field>>* tags.
 
 A relaxation coefficients field is defined inside a block delimited by the *<<begin_coef>>* and *<<end_coef>>* tags.
 
-A relaxation coefficients and reference fields must be defined in the U, V or Z grid, via keyword **TYPE_ZUV** and can be set using [Module FillMatrix](Base-Module-fillmatrix).
+Relaxation coefficients and reference fields must be defined in the U, V or Z grid, via keyword **TYPE_ZUV** and can be set using [Module FillMatrix](Base-Module-fillmatrix).
 
 ```
 <beginproperty>
-NAME                    : velocity U
-UNITS                   : m/s
-DIMENSION               : 3
-OUTPUT_HDF              : 1
+NAME                    : velocity U
+UNITS                   : m/s
+DIMENSION               : 3
+OUTPUT_HDF              : 1
 
 <<begin_field>>
-DEFAULTVALUE            : 0
-INITIALIZATION_METHOD   : HDF
-FILE_IN_TIME            : HDF
-FILENAME                : ../../GeneralData/Reference_vel_U.hdf5
-TYPE_ZUV                : z
+DEFAULTVALUE            : 0
+INITIALIZATION_METHOD   : HDF
+FILE_IN_TIME            : HDF
+FILENAME                : ../../GeneralData/Reference_vel_U.hdf5
+TYPE_ZUV                : z
 <<end_field>>
 
 <<begin_coef>>
-DEFAULTVALUE            : 1e9
-TYPE_ZUV                : u
-FILE_IN_TIME            : NONE
-REMAIN_CONSTANT         : 1
-INITIALIZATION_METHOD   : ASCII_FILE
-FILENAME                : ../../GeneralData/RelaxationCoefs_U.dat
+DEFAULTVALUE            : 1e9
+TYPE_ZUV                : u
+FILE_IN_TIME            : NONE
+REMAIN_CONSTANT         : 1
+INITIALIZATION_METHOD   : ASCII_FILE
+FILENAME                : ../../GeneralData/RelaxationCoefs_U.dat
 <<end_coef>>
 
 <endproperty>
 
 <beginproperty>
-NAME                    : velocity V
-UNITS                   : m/s
-DIMENSION               : 3
-OUTPUT_HDF              : 1
+NAME                    : velocity V
+UNITS                   : m/s
+DIMENSION               : 3
+OUTPUT_HDF              : 1
 
 <<begin_field>>
-DEFAULTVALUE            : 0
-INITIALIZATION_METHOD   : HDF
-FILE_IN_TIME            : HDF
-FILENAME                : ../../GeneralData/Reference_vel_V.hdf5
-TYPE_ZUV                : z
+DEFAULTVALUE            : 0
+INITIALIZATION_METHOD   : HDF
+FILE_IN_TIME            : HDF
+FILENAME                : ../../GeneralData/Reference_vel_V.hdf5
+TYPE_ZUV                : z
 <<end_field>>
 
 <<begin_coef>>
-DEFAULTVALUE            : 1e9
-TYPE_ZUV                : v
-FILE_IN_TIME            : NONE
-REMAIN_CONSTANT         : 1
-INITIALIZATION_METHOD   : ASCII_FILE
-FILENAME                : ./../GeneralData/RelaxationCoefs_V.dat
+DEFAULTVALUE            : 1e9
+TYPE_ZUV                : v
+FILE_IN_TIME            : NONE
+REMAIN_CONSTANT         : 1
+INITIALIZATION_METHOD   : ASCII_FILE
+FILENAME                : ./../GeneralData/RelaxationCoefs_V.dat
 
 <<end_coef>>
 
@@ -106,26 +106,26 @@ FILENAME                : ./../GeneralData/RelaxationCoefs_V.dat
 
 ```
 <beginproperty>
-NAME                    : temperature
-UNITS                   : ºC
-DIMENSION               : 3D
-OUTPUT_HDF              : 1
+NAME                    : temperature
+UNITS                   : ºC
+DIMENSION               : 3D
+OUTPUT_HDF              : 1
 
 <<begin_field>>
-DEFAULTVALUE            : 0
-INITIALIZATION_METHOD   : HDF
-FILE_IN_TIME            : HDF
-FILENAME                : ../../GeneralData/Reference_T.hdf5
-TYPE_ZUV                : z
+DEFAULTVALUE            : 0
+INITIALIZATION_METHOD   : HDF
+FILE_IN_TIME            : HDF
+FILENAME                : ../../GeneralData/Reference_T.hdf5
+TYPE_ZUV                : z
 <<end_field>>
 
 <<begin_coef>>
-DEFAULTVALUE            : 1e32
-TYPE_ZUV                : z
-FILE_IN_TIME            : NONE
-REMAIN_CONSTANT         : 1
-INITIALIZATION_METHOD   : ASCII_FILE
-FILENAME                : ../../GeneralData/RelaxationCoefs_T.dat
+DEFAULTVALUE            : 1e32
+TYPE_ZUV                : z
+FILE_IN_TIME            : NONE
+REMAIN_CONSTANT         : 1
+INITIALIZATION_METHOD   : ASCII_FILE
+FILENAME                : ../../GeneralData/RelaxationCoefs_T.dat
 
 <<end_coef>>
 

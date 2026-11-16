@@ -34,7 +34,7 @@ GUI stands for **G**raphical **U**ser **I**nterface. [Here](Tools-GUI-Mohid-grap
 
 In the next sections, are described the needed steps to be taken in order to perform a SWAT simulation whether using ArcView or MapWindow software.
 
-For the ArcView Tutorial see [SWAT in ArcView](Reference-Run-swat-model-arcview-interface)
+For the ArcView Tutorial see [SWAT in ArcView](Tutorials-Run-swat-model-arcview-interface)
 
-For the MapWindow Tutorial see [SWAT in MapWindow](Reference-Run-swat-model-mapwindow-interface)
+For the MapWindow Tutorial see [SWAT in MapWindow](Tutorials-Run-swat-model-mapwindow-interface)
 

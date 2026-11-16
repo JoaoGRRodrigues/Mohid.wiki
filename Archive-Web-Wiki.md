@@ -75,7 +75,7 @@ This will use the google charts equations api to render on-the-fly png images of
 
 #### Syntax Highlight extension
 
-Check out this page [Syntax_highlighter](Project-Syntax-highlighter) to install syntax highlighter.
+Check out this page [Syntax_highlighter](Archive-Web-Syntax-highlighter) to install syntax highlighter.
 
 #### Biblio extension
 

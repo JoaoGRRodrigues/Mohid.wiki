@@ -46,5 +46,5 @@ In [ImageMagick Studio](http://www.imagemagick.org/MagickStudio/scripts/MagickSt
 - [ImageMagick](http://www.imagemagick.org/script/index.php)
 - [2jpeg](Building-Windows-2jpeg)
 - [2gif](Tools-2gif)
-- [winzip](Reference-Winzip)
+- [winzip](Archive-Windows-Winzip)
 

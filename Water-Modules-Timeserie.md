@@ -8,6 +8,8 @@ Module TimeSerie manages all operations involving [Time Series](Input-Output-For
 
 ## Time Series input
 
+Input time series are ASCII files; their header and data layout are described in [Time Series format](Input-Output-Formats-Time-series).
+
 ## Time Series output
 
 Module TimeSerie handles results output in time series format. It acts as a server for other modules that which to output results in this format. This the client module needs to define the specifications with the location and other options of the output time series. This is made via a file:
@@ -61,7 +63,7 @@ LOCALIZATION_K   :  - grid cell layer location
 <EndTimeSerie>
 ```
 
-The [time series](Input-Output-Formats-Time-series) output format is described in [http://wiki.mohid.com/wiki/index.php?title=Time_Series](Input-Output-Formats-Time-series)
+The [time series](Input-Output-Formats-Time-series) output format is described in [Time Series format](Input-Output-Formats-Time-series)
 
 Example of definition of the time series output
 

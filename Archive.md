@@ -6,9 +6,9 @@ Historical material kept for reference only. Not maintained.
 
 ## Sections
 
-- [Linux](Archive-Linux) (117 pages)
-- [Web](Archive-Web) (25 pages)
-- [Windows](Archive-Windows) (1 pages)
+- [Linux](Archive-Linux) (103 pages)
+- [Web](Archive-Web) (35 pages)
+- [Windows](Archive-Windows) (4 pages)
 
 ## Pages
 
@@ -43,6 +43,7 @@ Historical material kept for reference only. Not maintained.
 - [VPN](Archive-Vpn) — Para aceder a VPN são necessários fazer os seguintes passos:
 - [Xcopy](Archive-Xcopy) — Copies files and directory trees for windows.
 - [Xerox Printer](Archive-Xerox-printer) — 1. Get the drivers in \\\\davinci\\Software\\ImpressoraXerox\Drivers\\Windows 2K XP 03 Vista PS and depending on 32-bit or 64-bit choose the adequate…
+- [Op Mer MH Por v1](Archive-Op-mer-mh-por-v1)
 
 ## Short entries
 

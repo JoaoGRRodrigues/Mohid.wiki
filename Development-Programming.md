@@ -42,6 +42,8 @@ Fortran style, program structure, scripting and utilities.
 - [Vba](Development-Programming-Vba)
 - [Visual Studio Configuration](Development-Programming-Visual-studio-configuration) — In Visual Studio, a configuration contains all the compiler and linker settings pre-saved, in order to build a solution (compile + link). It also may…
 - [Visual Studion Configuration](Development-Programming-Visual-studion-configuration) — In Visual Studio, a configuration contains all the compiler and linker settings pre-saved, in order to build a solution (compile + link). It also may…
+- [Ping](Development-Programming-Ping) — program ping
+- [Pong](Development-Programming-Pong) — program pong
 
 ## Short entries
 

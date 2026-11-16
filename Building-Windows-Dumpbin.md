@@ -42,6 +42,6 @@ Download and install the [Visual Studio C++ Express](http://www.microsoft.com/ex
 
 - [stacksize](Development-Programming-Stacksize)
 - [editbin](Development-Programming-Editbin)
-- [IncrementSizeOfStack](Reference-Incrementsizeofstack)
+- [IncrementSizeOfStack](Building-Linux-Incrementsizeofstack)
 - [Stack overflow](Development-Build-Stack-overflow)
 

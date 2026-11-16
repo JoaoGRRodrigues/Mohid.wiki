@@ -1,6 +1,7 @@
 **MOHID documentation**
 
 - [Home](Home)
+- **[Bibliography](Bibliography)**
 - **[Overview](Overview)**
 - **[MOHID Water](Water)**
   - [Modules](Water-Modules)

@@ -24,7 +24,7 @@ Visual Studio 2008 (or Visual Studio C++ 2010 Express) provides the [dumpbin](Bu
 
 ## How-To
 
-- Copy paste the following code and save it as a batchfile in your simulation *\\exe* folder under the name *[IncrementSizeOfStack](Reference-Incrementsizeofstack).bat*:
+- Copy paste the following code and save it as a batchfile in your simulation *\\exe* folder under the name *[IncrementSizeOfStack](Building-Linux-Incrementsizeofstack).bat*:
 
 ```
 @echo off

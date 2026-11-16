@@ -6,8 +6,8 @@ Every input and output file format used by the models, plus the keyword database
 
 ## Sections
 
-- [Formats](Input-Output-Formats) (13 pages)
-- [Keywords](Input-Output-Keywords) (11 pages)
+- [Formats](Input-Output-Formats) (12 pages)
+- [Keywords](Input-Output-Keywords) (10 pages)
 
 ## Pages
 

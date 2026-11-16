@@ -34,6 +34,13 @@ Web tools, databases and pages that used to live in the wiki.
 - [Calendar](Archive-Web-Calendar) — Mohid (un)official calendar.
 - [Hudson](Archive-Web-Hudson) — Hudson allows automatic daily builds and daily tests with a reporting system on top. Good to use with MOHID.
 - [RapidSvn](Archive-Web-Rapidsvn) — RapidSVN is a cross-platform GUI front-end for the Subversion revision system written in C++ using the wxWidgets framewo…
+- [Texmaker](Archive-Web-Texmaker) — Here's what I did to add a custom build command that would include the bibtex command: Options --> Configure T…
+- [Webcamp1](Archive-Web-Webcamp1) — This is the Webcamp1 users-defined programme. Webcamp1 is being held at rua lopes 77 2-D, lisboa during the 21…
+- [Goto](Archive-Web-Goto) — 1. Copy the goto.php extension in the extensions/goto.php of your mediawiki installation.
+- [WikiThis!](Archive-Web-Wikithis) — Add WikiThis! to your browser's personal toolbar so you can more easily post to this wiki.
+- [Css](Archive-Web-Css) — One of the most important concept of css is the box model. The box model provides the description of each geom…
+- [Templates](Archive-Web-Templates) — Templates allow to include pre-set wiki text inside an article. It can be useful to insert complex html data.
+- [Syntax highlighter](Archive-Web-Syntax-highlighter) — This wiki allows to embed code with syntax highlighting.
 
 ## Short entries
 

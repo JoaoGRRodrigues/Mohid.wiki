@@ -119,7 +119,7 @@ $$
 
 
 
-### [Compound sum](Reference#compound-sum)
+### [Compound sum](Reference-Compound-sum)
 
 - 
 

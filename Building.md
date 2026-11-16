@@ -6,8 +6,8 @@ Compilers, platforms and build recipes for the different systems MOHID runs on.
 
 ## Sections
 
-- [Linux](Building-Linux) (8 pages)
-- [Windows](Building-Windows) (8 pages)
+- [Linux](Building-Linux) (9 pages)
+- [Windows](Building-Windows) (7 pages)
 
 ## Pages
 

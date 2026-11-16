@@ -31,7 +31,7 @@ Start > Definições > Ligações > Definição GPRS > ligação PAP
 concluir
 ```
 
-## [Time2me](Reference#time2me)
+## [Time2me](Reference-Time2me)
 
 ## External links
 

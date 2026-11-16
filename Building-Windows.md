@@ -37,7 +37,4 @@ Useful windows utility to turn *jpeg* files into *eps* files.
 #### External References
 
 - [Download here.](http://www.pdflib.com/products/more/jpeg2ps.html)
-- [2jpeg](Building-Windows-2jpeg)
-- [2gif](Tools-2gif)
-- [Convert](Building-Windows-Convert)
 

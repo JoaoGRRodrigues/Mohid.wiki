@@ -2,7 +2,7 @@
 
 # Html
 
-You can embed generic html in this wiki. However, in order to simplify the wiki markup we recommend the use of [templates](Reference-Templates) whenever possible. Here is a list of useful html snippets.
+You can embed generic html in this wiki. However, in order to simplify the wiki markup we recommend the use of [templates](Archive-Web-Templates) whenever possible. Here is a list of useful html snippets.
 
 ## Embedding generic **html** in this [wiki](Archive-Web-Wiki)
 
