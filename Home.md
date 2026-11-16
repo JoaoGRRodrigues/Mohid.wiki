@@ -17,7 +17,7 @@ MOHID is a three-dimensional water modelling system developed by MARETEC (Instit
 
 | Section | Pages | What it covers |
 |---|---|---|
-| [Bibliography](Bibliography) | 7 | Journal papers, conference papers, theses, books and reports. |
+| [Bibliography](Bibliography) | 33 | Journal papers, conference papers, theses, books and reports. |
 | [Overview](Overview) | 13 | What MOHID is, how it is structured, who develops it and where it is used. |
 | [MOHID Water](Water) | 67 | The three-dimensional hydrodynamic and water-quality model for estuaries, coastal seas and reservoirs. |
 | [MOHID Land](Land) | 9 | The watershed and hydrological model: runoff, soil water, aquifers and river networks. |
