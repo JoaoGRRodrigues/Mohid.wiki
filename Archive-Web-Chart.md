@@ -1,4 +1,4 @@
-<!-- generated from docs/manual/building/chart.md by scripts/wiki_sync.py; do not edit here -->
+<!-- generated from docs/manual/archive/web/chart.md by scripts/wiki_sync.py; do not edit here -->
 
 # Chart
 

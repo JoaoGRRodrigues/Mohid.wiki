@@ -26,7 +26,7 @@
 > -   Module Profile
 > -   [Module SedimentQuality](Water-Modules-Sedimentquality)
 > -   Module StopWatch
-> -   [Module Time](Water-Modules#module-time#module-time)
+> -   [Module Time](Water-Modules#module-time)
 > -   [Module TimeSerie](Water-Modules-Timeserie)
 > -   Module Triangulation
 > -   [Module WaterQuality](Water-Modules-Waterquality)
@@ -37,14 +37,14 @@
 
 **Mohid Base 2 project DAG tree**: Ellipsoids are source files; Quiver arrows are module's dependencies (**use** ModuleXpto). *Sketch made using [yED](http://www.yworks.com/en/index.html)*
 
-> -   [Module AdvectionDiffusion](Water-Modules#module-advectiondiffusion#module-advectiondiffusion)
+> -   [Module AdvectionDiffusion](Water-Modules#module-advectiondiffusion)
 > -   [Module Atmosphere](Water-Modules-Atmosphere)
 > -   Module BasinGeometry
 > -   [Module BoxDif](Base-Module-boxdif)
 > -   [Module FillMatrix](Base-Module-fillmatrix)
 > -   [Module Geometry](Base-Module-geometry)
-> -   [Module GridData](Water-Modules#module-griddata#module-griddata)
-> -   [Module HorizontalGrid](Water-Modules#module-horizontalgrid#module-horizontalgrid)
+> -   [Module GridData](Water-Modules#module-griddata)
+> -   [Module HorizontalGrid](Water-Modules#module-horizontalgrid)
 > -   [Module HorizontalMap](Base-Module-horizontalmap)
 > -   Module Interpolation
 > -   [Module Map](Base-Module-map)
@@ -56,7 +56,7 @@
 
 **MohidWater project DAG tree**: Ellipsoids are source files; Quiver arrows are module's dependencies (**use** ModuleXpto). *Sketch made using [yED](http://www.yworks.com/en/index.html)*
 
-> -   [Main](Water#main#main)
+> -   [Main](Water#main)
 > -   [Module Assimilation](Water-Modules-Assimilation)
 > -   [Module Consolidation](Water-Modules-Consolidation)
 > -   [Module FreeVerticalMovement](Water-Modules-Freeverticalmovement)
@@ -68,13 +68,13 @@
 > -   [Module InterfaceWaterAir](Water-Modules-Interfacewaterair)
 > -   [Module Jet](Water-Modules-Jet)
 > -   [Module Lagrangian](Water-Modules-Lagrangian)
-> -   [Module Model](Water-Modules#module-model#module-model)
+> -   [Module Model](Water-Modules#module-model)
 > -   [Module Oil](Water-Modules-Oil)
 > -   Module OpenBoundary
 > -   [Module Sand](Water-Modules-Sand)
 > -   [Module SedimentProperties](Water-Modules-Sedimentproperties)
 > -   Module Toga
-> -   [Module TurbGOTM](Water-Modules#module-turbgotm#module-turbgotm)
+> -   [Module TurbGOTM](Water-Modules#module-turbgotm)
 > -   [Module Turbulence](Water-Modules-Turbulence)
 > -   [Module WaterProperties](Water-Modules-Waterproperties)
 > -   [Module Waves](Water-Modules-Waves)

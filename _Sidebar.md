@@ -13,6 +13,7 @@
   - [Formats](Input-Output-Formats)
   - [Keywords](Input-Output-Keywords)
 - **[Development](Development)**
+  - [Build](Development-Build)
   - [Programming](Development-Programming)
 - **[Building and platforms](Building)**
   - [Linux](Building-Linux)

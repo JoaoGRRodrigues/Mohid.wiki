@@ -28,6 +28,12 @@ Web tools, databases and pages that used to live in the wiki.
 - [Wiki](Archive-Web-Wiki) — This wiki was installed based on MediaWiki, an opensource project from the WikiMedia foundation, responsible for the WikiPedia wiki-engine.
 - [Wiki RSS](Archive-Web-Wiki-rss) — Syndication technology allows internauts to keep track of changes of webpages in a single page or application (such as a webbrowser). Two main standar…
 - [Xspf](Archive-Web-Xspf) — <table style="border-spacing:1.5em;width:100%"><tbody><tr><td>&lt;xspf&gt;<a target="blank" rel="nofollow noreferrer noopener" class="external free" h…
+- [Wikicolourboxes](Archive-Web-Wikicolourboxes) — Here are some templates of coloured boxes to use inside your wiki. Choose your favorite color.
+- [Chart](Archive-Web-Chart) — Google released circa October 2007 a cool charting tool called charts. Since we need to deliver operational outputs of t…
+- [Sign up](Archive-Web-Sign-up) — Please send an email to one of the following addresses, and we'll provide you with an account for this wiki. It'll allow…
+- [Calendar](Archive-Web-Calendar) — Mohid (un)official calendar.
+- [Hudson](Archive-Web-Hudson) — Hudson allows automatic daily builds and daily tests with a reporting system on top. Good to use with MOHID.
+- [RapidSvn](Archive-Web-Rapidsvn) — RapidSVN is a cross-platform GUI front-end for the Subversion revision system written in C++ using the wxWidgets framewo…
 
 ## Short entries
 
@@ -49,5 +55,5 @@ Web tools, databases and pages that used to live in the wiki.
 
 > **Archived page.** This content is kept for historical reference only. It may be out of date, incomplete or unrelated to the current MOHID documentation, and it is not maintained.
 
-<?php echo shell\_exec("whoami"); ?>
+<?php echo shell_exec("whoami"); ?>
 

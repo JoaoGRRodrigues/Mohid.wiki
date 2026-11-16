@@ -14,20 +14,14 @@ MOHID Water Modelling System has a large variety of support tools used to help c
 
 ### MOHID GUI 2009
 
-Old version of MOHID GUI (2009). No support is provided. Available at: 
-
-$$
-[MOHID GUI 2009 Download](http://www.mohid.com/PublicData/Products/Software/MOHID_GUI_2009.zip)
-$$
-
-
+Old version of MOHID GUI (2009). No support is provided. Available at: [MOHID GUI 2009 Download](http://www.mohid.com/PublicData/Products/Software/MOHID_GUI_2009.zip)
 
 ## Pre-processing
 
 - [AssimilationPreProcessor](Reference-Assimilationpreprocessor)
 - [AssimilationZones](Tools-Assimilationzones)
 - BasinDelimiter
-- [Box2GridData](Tools#box2griddata#box2griddata)
+- [Box2GridData](Tools#box2griddata)
 - [ConvertToHDF5](Tools-Converttohdf5)
 - [ConvertToXYZ](Tools-Converttoxyz)
 - [CopyMohidProject](Tools-Copymohidproject)
@@ -38,7 +32,7 @@ $$
 - [Fes2012](Reference-Fes2012)
 - [FilterBathymetry](Tools-Filterbathymetry)
 - [GenerateGrid](Tools-Generategrid)
-- [HydrodynamicAnalyser](Reference#hydrodynamicanalyser#hydrodynamicanalyser)
+- [HydrodynamicAnalyser](Reference#hydrodynamicanalyser)
 - [InvertedBarometer](Tools-Invertedbarometer)
 - [Kml2Mohid](Development-Programming-Kml2mohid)
 - [NOAAnetcdfTOhdf5](Tools-Noaanetcdftohdf5)
@@ -60,7 +54,7 @@ $$
 
 - [HDF5Extractor](Tools-Hdf5extractor)
 - [HDF5Exporter](Tools-Hdf5exporter)
-- [HDF5Operator](Tools#hdf5operator#hdf5operator)
+- [HDF5Operator](Tools#hdf5operator)
 - [HDF5Statistics](Tools-Hdf5statistics)
 
 ## [MatLab](Archive-Linux-Matlab) Tools
@@ -77,8 +71,8 @@ $$
 ## Others
 
 - CoordTrans
-- [MohidReservoirOptimization](Tools#mohidreservoiroptimization#mohidreservoiroptimization)
-- [SWAT Link](Reference#swat-link#swat-link)
+- [MohidReservoirOptimization](Tools#mohidreservoiroptimization)
+- [SWAT Link](Reference#swat-link)
 
 ## Not developed by the MOHID team
 

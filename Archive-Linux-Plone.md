@@ -8,7 +8,7 @@
 
 ### Linux
 
-- Download and install <goto>plone</goto> for linux.
+- Download and install [plone](Archive-Linux-Plone) for linux.
 
 ```
 > tar -xvf plone.tar.gz
@@ -44,5 +44,5 @@ The account has full 'Manager' privileges.
 
 ## External references
 
-- <goto>Plone</goto>
+- [Plone](Archive-Linux-Plone)
 

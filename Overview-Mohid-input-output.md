@@ -12,8 +12,8 @@ To input data into MOHID please see [Module FillMatrix](Base-Module-fillmatrix) 
 
 ### HDF outputs
 
-- [OUTPUT\_TIME](Input-Output-Keywords-Output-time)
-- [SURFACE\_OUTPUT\_TIME](Input-Output-Keywords-Surface-output-time)
+- [OUTPUT_TIME](Input-Output-Keywords-Output-time)
+- [SURFACE_OUTPUT_TIME](Input-Output-Keywords-Surface-output-time)
 
 ### Time series outputs
 

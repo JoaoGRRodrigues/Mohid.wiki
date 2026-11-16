@@ -43,5 +43,5 @@ Download and install the [Visual Studio C++ Express](http://www.microsoft.com/ex
 - [stacksize](Development-Programming-Stacksize)
 - [editbin](Development-Programming-Editbin)
 - [IncrementSizeOfStack](Reference-Incrementsizeofstack)
-- [Stack overflow](https://github.com/Mohid-Water-Modelling-System/Mohid/blob/master/docs/manual/development/build/stack-overflow.md)
+- [Stack overflow](Development-Build-Stack-overflow)
 

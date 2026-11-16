@@ -1,4 +1,4 @@
-<!-- generated from docs/manual/tools/rapidsvn.md by scripts/wiki_sync.py; do not edit here -->
+<!-- generated from docs/manual/archive/web/rapidsvn.md by scripts/wiki_sync.py; do not edit here -->
 
 # RapidSvn
 

@@ -35,7 +35,7 @@ It contains all the configuration files of all the runs. Here's the full list of
 - MacroAlgae.dat
 - Life.dat
 - SedimentProperties.dat
-- [SedimentGeometry.dat](Input-Output#sedimentgeometry-dat#sedimentgeometry-dat)
+- [SedimentGeometry.dat](Input-Output#sedimentgeometry-dat)
 - Consolidation.dat
 - Assimilation.dat
 - HydrodynamicFile.dat

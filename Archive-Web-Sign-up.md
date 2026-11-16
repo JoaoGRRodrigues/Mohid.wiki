@@ -1,4 +1,4 @@
-<!-- generated from docs/manual/reference/sign-up.md by scripts/wiki_sync.py; do not edit here -->
+<!-- generated from docs/manual/archive/web/sign-up.md by scripts/wiki_sync.py; do not edit here -->
 
 # Sign up
 

@@ -12,29 +12,17 @@ Currently, and due to the use of the new Intel Fortran compiler both Mohid Water
 
 The [Mohid Water](Water-Mohid-water) ability to run Nested Models was accomplished by creating a linked list of all the models and by attributing to each one a father-son identification, through which the models communicate. The first stage for introducing parallel processing in Mohid was to add the possibility of launching a process by each model to run, and then, using MPICH, establish communication between models. This enables each sub-model to run in a different processor (even if the processor belongs to a different computer, as long as it is in the same network) and in parallel, instead of running all in the same processor and each model having to wait for the others to perform their calculations. Currently Nested Models have a one-way communication, border conditions being passed from father to son. This results in a assyncronous comunication where the fathe model can calculate the next time step without wayting its sons. In most applications fathers are much lighter (faster) than their sons...
 
-Parallel processing as it is presently implemented in Mohid, could not be achieved without [object oriented programming](Development-Programming-Object-oriented-programming) philosophy, as each model is an instance of [class Model](Water-Modules#module-model#module-model) and no changes, exception made to the implementation of the MPI communications calls needed to be added. Using this feature, computational speed was improved (varying from application to application), as now the whole model will take the same time as the slowest model to run plus the time to communicate with the other processes. Here, the network communication speed plays an important role, as it can become limiting. However, the amount of information passing between models, depending of course on the memory allocated for each model, has not yet proven to be big enough to make a 100 Mbps network connection time limiting.
+Parallel processing as it is presently implemented in Mohid, could not be achieved without [object oriented programming](Development-Programming-Object-oriented-programming) philosophy, as each model is an instance of [class Model](Water-Modules#module-model) and no changes, exception made to the implementation of the MPI communications calls needed to be added. Using this feature, computational speed was improved (varying from application to application), as now the whole model will take the same time as the slowest model to run plus the time to communicate with the other processes. Here, the network communication speed plays an important role, as it can become limiting. However, the amount of information passing between models, depending of course on the memory allocated for each model, has not yet proven to be big enough to make a 100 Mbps network connection time limiting.
 
-[Domain Decomposition](Reference-Domain-decomposition) is an ongoing project, The present version decouples a domain into several subdomains that communicate among them (2-way) via MPI. See the follow report 
+[Domain Decomposition](Reference-Domain-decomposition) is an ongoing project, The present version decouples a domain into several subdomains that communicate among them (2-way) via MPI. See the follow report [MPI_DD_Report](http://www.mohid.com/PublicData/Products/Manuals/Mohid_MPI_DomainDecomposition.pdf) where a description of the MPI/Domain Decomposition functionality is described.
 
-$$
-[MPI\_DD\_Report](http://www.mohid.com/PublicData/Products/Manuals/Mohid_MPI_DomainDecomposition.pdf)
-$$
+Find here information on how to [setup a MOHID simulation using MPI](Development-Setup-a-mohid-simulation-using-mpi) and on [compiling Mohid with MPI](Development-Build-Compiling-mohid-with-mpi).
 
- where a description of the MPI/Domain Decomposition functionality is described.
-
-Find here information on how to [setup a MOHID simulation using MPI](Development-Setup-a-mohid-simulation-using-mpi) and on [compiling Mohid with MPI](https://github.com/Mohid-Water-Modelling-System/Mohid/blob/master/docs/manual/development/build/compiling-mohid-with-mpi.md).
-
-The problem with the current MPI implementation is it's complexity. MPI directives are spread throughout the code. This complexity is very hard to understand from the programming point of view. The proposed solution is to consolidate MPI calls in a single point using the [Actor Model](Reference-Actor-model) ([
-
-$$
-1
-$$
-
-](http://en.wikipedia.org/wiki/Actor_model)).
+The problem with the current MPI implementation is it's complexity. MPI directives are spread throughout the code. This complexity is very hard to understand from the programming point of view. The proposed solution is to consolidate MPI calls in a single point using the [Actor Model](Reference-Actor-model) ([\[1\]](http://en.wikipedia.org/wiki/Actor_model)).
 
 ## Parallel processing via OpenMP
 
-Parallel processing using OpenMP is currently being implemented in Mohid by defining directives **to optimize loops**. These directives are defined as comments in the code and therefore need special compilation options. See more on [compiling Mohid with OpenMP](https://github.com/Mohid-Water-Modelling-System/Mohid/blob/master/docs/manual/development/build/compiling-mohid-with-openmp.md). Without special compilation these instructions are not considered in normal Fortran compilation.
+Parallel processing using OpenMP is currently being implemented in Mohid by defining directives **to optimize loops**. These directives are defined as comments in the code and therefore need special compilation options. See more on [compiling Mohid with OpenMP](Development-Build-Compiling-mohid-with-openmp). Without special compilation these instructions are not considered in normal Fortran compilation.
 
 OpenMP parallel processing can be used in **multi core processors** present in the same computer. It cannot be used to parallel processing using processors located in several computers in a cluster.
 

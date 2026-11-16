@@ -44,7 +44,7 @@ $ move *.* This_snap
 
 - [2eps](Building-Windows-Convert)
 - [Convert](Building-Windows-Convert)
-- [Jpeg2ps](Building-Windows#jpeg2ps#jpeg2ps)
+- [Jpeg2ps](Building-Windows#jpeg2ps)
 - [Winzip](Reference-Winzip)
 - [2jpeg](Building-Windows-2jpeg)
 

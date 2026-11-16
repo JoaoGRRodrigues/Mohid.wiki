@@ -2,7 +2,7 @@
 
 # Sudo
 
-**Sudo** is the linux command that allows users to perform [su](Archive-Linux#su#su) commands.
+**Sudo** is the linux command that allows users to perform [su](Archive-Linux#su) commands.
 
 ## Sudoers list
 

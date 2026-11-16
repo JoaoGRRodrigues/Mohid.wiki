@@ -4,7 +4,7 @@
 
 ## Overview
 
-OUTPUT\_TIME is a [keyword](Input-Output-Keywords-Keywords) which is common to several MOHID [modules](Water-Modules-Modules). It is normally used to identify the frequency of results outputs in [HDF5](Tools-Hdf5) format.
+OUTPUT_TIME is a [keyword](Input-Output-Keywords-Keywords) which is common to several MOHID [modules](Water-Modules-Modules). It is normally used to identify the frequency of results outputs in [HDF5](Tools-Hdf5) format.
 
 ## Usage
 
@@ -43,5 +43,5 @@ Here is a list of modules in which this keyword can be used in the correspondent
 
 ## See also
 
-[SURFACE\_OUTPUT\_TIME](Input-Output-Keywords-Surface-output-time)
+[SURFACE_OUTPUT_TIME](Input-Output-Keywords-Surface-output-time)
 

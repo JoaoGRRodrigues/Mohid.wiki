@@ -61,7 +61,7 @@ LOCALIZATION_K   :  - grid cell layer location
 <EndTimeSerie>
 ```
 
-The [time series](Input-Output-Formats-Time-series) output format is described in [http://wiki.mohid.com/wiki/index.php?title=Time\_Series](Input-Output-Formats-Time-series)
+The [time series](Input-Output-Formats-Time-series) output format is described in [http://wiki.mohid.com/wiki/index.php?title=Time_Series](Input-Output-Formats-Time-series)
 
 Example of definition of the time series output
 

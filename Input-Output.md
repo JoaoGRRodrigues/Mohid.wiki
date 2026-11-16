@@ -16,7 +16,6 @@ Every input and output file format used by the models, plus the keyword database
 - [Input Data Errors](Input-Output-Input-data-errors) — User input data errors in Mohid can be estimated coarsely in near 90% of total execution errors, and can have two origins: user distraction or user un…
 - [InterfaceSedimentWater.dat](Input-Output-Interfacesedimentwater-dat)
 - [Land boundary condition](Input-Output-Land-boundary-condition) — The land boundary presently in the MOHID system is imposed in the form of water and mass fluxes.
-- [Land boundary condition;](Input-Output-Land-boundary-condition) — The land boundary presently in the MOHID system is imposed in the form of water and mass fluxes.
 - [Nomfich.dat file](Input-Output-Nomfich-dat-file) — A nomfich.dat file is a file commonly used in the MOHID Framework to indicate to a MOHID program the name and path of the input (instructions) file(s)…
 - [Outputs.dat](Input-Output-Outputs-dat) — SWAT\WITH\CHANGES  : 1
 - [Sediment.dat](Input-Output-Sediment-dat)
@@ -29,7 +28,7 @@ Every input and output file format used by the models, plus the keyword database
 
 ### Imposing baroclinic radiation
 
-Hydrodynamic\_x.dat
+Hydrodynamic_x.dat
 
 ```
 !ON = 1, OFF = 0

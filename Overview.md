@@ -26,7 +26,7 @@ What MOHID is, how it is structured, who develops it and where it is used.
 
 ### Mohid GIS Overview
 
-Mohid GIS is a [GIS](http://en.wikipedia.org/wiki/Gis) specifically designed to support [Mohid Water Modelling System](Overview#mohid-water-modelling-system#mohid-water-modelling-system).
+Mohid GIS is a [GIS](http://en.wikipedia.org/wiki/Gis) specifically designed to support [Mohid Water Modelling System](Overview#mohid-water-modelling-system).
 
 ### Mohid Water Biogeochemistry
 
@@ -40,7 +40,7 @@ Mohid GIS is a [GIS](http://en.wikipedia.org/wiki/Gis) specifically designed to 
 
 [Module MacroAlgae](Water-Modules-Macroalgae)
 
-[Module Bivalve](Water-Modules#module-bivalve#module-bivalve)
+[Module Bivalve](Water-Modules#module-bivalve)
 
 ### Mohid Water Modelling System
 

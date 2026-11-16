@@ -6,8 +6,8 @@ How the source code is organised and how to write, compile and debug it.
 
 ## Sections
 
-- [Build](https://github.com/Mohid-Water-Modelling-System/Mohid/blob/master/docs/manual/development/build/README.md) (13 pages)
-- [Programming](Development-Programming) (40 pages)
+- [Build](Development-Build) (13 pages)
+- [Programming](Development-Programming) (41 pages)
 
 ## Pages
 

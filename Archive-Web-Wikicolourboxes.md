@@ -1,4 +1,4 @@
-<!-- generated from docs/manual/project/wikicolourboxes.md by scripts/wiki_sync.py; do not edit here -->
+<!-- generated from docs/manual/archive/web/wikicolourboxes.md by scripts/wiki_sync.py; do not edit here -->
 
 # Wikicolourboxes
 

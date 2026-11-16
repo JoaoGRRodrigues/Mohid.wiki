@@ -27,6 +27,6 @@
 ## External References
 
 - [Download here](http://batch.fcodersoft.com/2jpeg/)
-- [jpeg2ps](Building-Windows#jpeg2ps#jpeg2ps)
+- [jpeg2ps](Building-Windows#jpeg2ps)
 - [2gif](Tools-2gif)
 

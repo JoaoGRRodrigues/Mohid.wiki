@@ -1,4 +1,4 @@
-<!-- generated from docs/manual/tools/tortoisesvn.md by scripts/wiki_sync.py; do not edit here -->
+<!-- generated from docs/manual/archive/windows/tortoisesvn.md by scripts/wiki_sync.py; do not edit here -->
 
 # TortoiseSvn
 
@@ -10,7 +10,7 @@ Simply install presto the tortoise svn [Tortoise svn](http://tortoisesvn.tigris.
 
 ### Creating a new local repo
 
-Here's the quick how-to add a new **mohid\_net** project from our local intranet repository:
+Here's the quick how-to add a new **mohid_net** project from our local intranet repository:
 
 - Create a new folder:
 
@@ -46,6 +46,6 @@ Here's the quick how-to add a new **mohid\_net** project from our local intranet
 
 ## External References
 
-- <goto>TortoiseSvn</goto>
-- <goto>RapidSvn</goto>
+- [TortoiseSvn](Archive-Windows-Tortoisesvn)
+- [RapidSvn](Archive-Web-Rapidsvn)
 

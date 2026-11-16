@@ -35,33 +35,15 @@ VMMRTSRV06                                   4  1024     2     -b----   6656.9
 
 How to start a VM? 
 
-\> sudo /usr/sbin/xm start VMMRTSRV0
-
-$$
-2-6
-$$
-
-
+\> sudo /usr/sbin/xm start VMMRTSRV0\[2-6\]
 
 How to reboot a VM? 
 
-\> sudo /usr/sbin/xm reboot VMMRTSRV0
-
-$$
-2-6
-$$
-
-
+\> sudo /usr/sbin/xm reboot VMMRTSRV0\[2-6\]
 
 How to shutdown a VM? 
 
-\> sudo /usr/sbin/xm shutdown VMMRTSRV0
-
-$$
-2-6
-$$
-
-
+\> sudo /usr/sbin/xm shutdown VMMRTSRV0\[2-6\]
 
 How to list installed VMs? 
 
@@ -87,7 +69,7 @@ How do I know which commands are available with *xm*? 
 
 ### Maretec Xen domains
 
-VMMRTSRV07\_EINSTEIN
+VMMRTSRV07_EINSTEIN
 
 a windows server 2003 web-pages server on the DMZ. Domain name is **einstein.maretec.ist.utl.pt**, IP is **192.168.21.10** and VNC console access is **192.168.20.125:1**.
 
@@ -99,7 +81,7 @@ a windows server 2003 database server on the LAN. Domain name is **copernico.mar
 
 A dedicated [OpenDAP](Archive-Linux-Opendap)/[Thredds](Archive-Linux-Thredds) server on the DMZ. Domain name is **opendap.mohid.com**, IP is **192.168.21.20** and VNC console access is **192.168.20.125:2**.
 
-[VMMRTSRV08\_FTP](Archive-Linux-Vmmrtsrv08-ftp)
+[VMMRTSRV08_FTP](Archive-Linux-Vmmrtsrv08-ftp)
 
 A dedicated FTP server on the DMZ. Domain name is **ftpserver.maretec.ist.utl.pt**, IP is **192.168.21.30** and VNC console access is **192.168.20.125:?**.
 
@@ -219,14 +201,8 @@ vim>:q
 
 ## Accessing via VNC
 
-- Install <goto>TightVNC client</goto>.
-- Then access to **192.168.20.125:?** to have console access. You need to determine which port(**?**) is allocated to the VM. You can test values ranging from 
-
-$$
-1-9
-$$
-
-, or you can check the *xen\_config* directory in the **192.168.20.125** machine (access it with [ssh](Archive-Linux-Ssh) or putty).
+- Install TightVNC client.
+- Then access to **192.168.20.125:?** to have console access. You need to determine which port(**?**) is allocated to the VM. You can test values ranging from \[1-9\], or you can check the *xen_config* directory in the **192.168.20.125** machine (access it with [ssh](Archive-Linux-Ssh) or putty).
 
 ## How do I know how much space do I have left free?
 
@@ -258,9 +234,9 @@ Suppose you want to create a new LV (Logical Volume) within the VG (Volume Group
 
 ## See also
 
-- [Xen\_workshop](Archive-Linux-Xen-workshop)
+- [Xen_workshop](Archive-Linux-Xen-workshop)
 - [VMMRTSRV06](Archive-Linux-Vmmrtsrv06)
-- [VMMRTSRV08\_FTP -> VM with FTP Server](Archive-Linux-Vmmrtsrv08-ftp)
+- [VMMRTSRV08_FTP -> VM with FTP Server](Archive-Linux-Vmmrtsrv08-ftp)
 
 ## External references
 

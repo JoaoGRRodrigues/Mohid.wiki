@@ -181,7 +181,7 @@ Where you define all your macros, custom commands and usepackages. It can be reu
 
 *NOTE: To manage all your citations and references online, I heartily recommend [CiteULike](Archive-Citeulike).*
 
-Where you keep all your life's references and citations. It is common to reuse always the same up-to-date bibtex file for all your works. It is included in the [tex file](Archive-Linux-Latex). Note that the bibtex file is usually created from a citation manager like [CiteULike](Archive-Citeulike) or <goto>Endnote</goto>. You can also use it with your [OpenOffice](Archive-Linux-Openoffice-bibliography) documents.
+Where you keep all your life's references and citations. It is common to reuse always the same up-to-date bibtex file for all your works. It is included in the [tex file](Archive-Linux-Latex). Note that the bibtex file is usually created from a citation manager like [CiteULike](Archive-Citeulike) or Endnote. You can also use it with your [OpenOffice](Archive-Linux-Openoffice-bibliography) documents.
 
 ```
 %Guillaume.bibTemplate:Anchor
@@ -242,7 +242,7 @@ Or, you can use the [latex makefile](Building-Linux-Latex-makefile) project, cop
 ## See Also
 
 - [Latex](Archive-Linux-Latex)
-- [Latex\_makefile](Building-Linux-Latex-makefile)
+- [Latex_makefile](Building-Linux-Latex-makefile)
 
 ## External references
 

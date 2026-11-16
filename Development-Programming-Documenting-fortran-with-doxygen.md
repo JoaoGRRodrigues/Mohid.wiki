@@ -1,4 +1,4 @@
-<!-- generated from docs/manual/development/documenting-fortran-with-doxygen.md by scripts/wiki_sync.py; do not edit here -->
+<!-- generated from docs/manual/development/programming/documenting-fortran-with-doxygen.md by scripts/wiki_sync.py; do not edit here -->
 
 # Documenting Fortran with Doxygen
 

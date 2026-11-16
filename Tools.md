@@ -34,7 +34,6 @@ Pre- and post-processing programs, graphical interfaces and helper utilities.
 - [HDF5Exporter](Tools-Hdf5exporter) — The application HDF5Exporter produces time series from data contained in HDF5 files in MOHID format .
 - [HDF5Extractor](Tools-Hdf5extractor) — The application HDF5Extractor extracts from an HDF5 file data to produce one or more smaller HDF5 files.
 - [HDF5Statistics](Tools-Hdf5statistics) — The application HDF5Statistics produces time statistics in HDF5 format from data existent in HDF5 files.
-- [Hudson](Tools-Hudson) — Hudson allows automatic daily builds and daily tests with a reporting system on top. Good to use with MOHID.
 - [InvertedBarometer](Tools-Invertedbarometer) — This application creates water level time series for tide gauge locations according with the inverted (inverse) barometer effect.
 - [JoinTimeSeries](Tools-Jointimeseries) — JoinTimeSeries is a MOHID support tool designed to join several time series files in a single file.
 - [Libfproj4](Tools-Libfproj4) — libfproj4 is a Fortran wrapper for PROJ4 library. It was developed as of the GLIMMER project and can be found in libfproj4-1.0.tar.gz. This wrapper is…
@@ -43,10 +42,8 @@ Pre- and post-processing programs, graphical interfaces and helper utilities.
 - [Ncdump](Tools-Ncdump) — ASCII dumps the datafile header only:
 - [NOAAnetcdfTOhdf5](Tools-Noaanetcdftohdf5) — The NOAAnetcdfTOhdf5 is an application which allows the conversion of NOAA meteorological reanalysis files in NetCDF format to HDF5 format readable by…
 - [PROJ4](Tools-Proj4) — This page explains what is PROJ4 library and how to use it from the command line, in Windows and in Linux.
-- [RapidSvn](Tools-Rapidsvn) — RapidSVN is a cross-platform GUI front-end for the Subversion revision system written in C++ using the wxWidgets framework. This project also includes…
 - [SmoothBatimNesting](Tools-Smoothbatimnesting) — Animation consisting of three frames showing respectively i) the father bathymetry, ii) the son bathym, iii) and the interpolated bathym.
 - [Tide Preview](Tools-Tide-preview) — Configuration of the TidePrevInput.dat file:
-- [TortoiseSvn](Tools-Tortoisesvn) — Simply install presto the tortoise svn Tortoise svn. You can also see video screencasts instead of the picture-only tutorial below...
 - [WOAnetcdfTOhdf5](Tools-Woanetcdftohdf5) — This program converts the NetCDF files of the World Ocean Atlas 2005 (WOA05) into HDF5, it allows to create HDF5 files for Mohid using the Module LIFE…
 
 ## Short entries
@@ -90,9 +87,5 @@ HDFView is java based (cross-platform) HDF4 and HDF5 viewer and editor. It allow
 MohidReservoirOptimization is part of Mohid system. It is used to create bathymetries to be used with the CEQUAL-W2 EPA's program. It is writen in FORTRAN95.
 
 - [User manual](Reference-User-manual).
-- [Technical manual](Reference#technical-manual#technical-manual).
-
-### Search
-
-<table style="padding:1em"><tbody><tr><td width="15%"></td><td width="17%"><a href="http://wiki.mohid.com/wikisearch.html"><img id="mohid" src="images/Mohid.gif" alt="google"></a></td><td width="33%"><input type="text" name="q" size="40"></td><td width="10%"><input type="submit" name="sa" value="Search"></td><td width="15%"></td></tr></tbody></table>
+- [Technical manual](Reference#technical-manual).
 

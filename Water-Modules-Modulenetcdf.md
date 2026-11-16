@@ -4,7 +4,7 @@
 
 ## Overview
 
-ModuleNETCDF is an interface module between the [netcdf](Archive-Linux-Netcdf) libraries and [Mohid Framework](Development-Programming#mohid-framework#mohid-framework), and it was developed in order to read and write netcdf files in a managed and straighforward way.
+ModuleNETCDF is an interface module between the [netcdf](Archive-Linux-Netcdf) libraries and [Mohid Framework](Development-Programming#mohid-framework), and it was developed in order to read and write netcdf files in a managed and straighforward way.
 
 ## Using ModuleNETCDF to write a netcdf file
 

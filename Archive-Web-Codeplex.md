@@ -17,19 +17,13 @@ One of the coolest things about Codeplex is that you can get information about t
 ### Windows
 
 1. [How to install TortoiseSvn client](http://screencast.com/t/NHw3UL5NEWu)
-2. [How to checkout latest version of the code from codeplex with TortoiseSvn client](http://screencast.com/t/roTXBTea) or you can check the [text equivalent](Tools-Tortoisesvn) of it.
+2. [How to checkout latest version of the code from codeplex with TortoiseSvn client](http://screencast.com/t/roTXBTea) or you can check the [text equivalent](Archive-Windows-Tortoisesvn) of it.
 3. How to compile the MOHID code in Visual Studio 2008
-4. [How to commit changes to the code into the codeplex](Tools-Tortoisesvn).
+4. [How to commit changes to the code into the codeplex](Archive-Windows-Tortoisesvn).
 
 ### Linux
 
-#### Video instructions 
-
-$$
-english only
-$$
-
-
+#### Video instructions \[english only\]
 
 1. [How to compile the hdf5 libraries with fortran enabled](Tools-Hdf5)
 2. [How to get the latest version of the code](http://screencast.com/t/4yexXUxB)
@@ -64,6 +58,6 @@ To build an executable from the source code, follow these lines:
 
 ## See also
 
-- [TortoiseSvn](Tools-Tortoisesvn)
+- [TortoiseSvn](Archive-Windows-Tortoisesvn)
 - [svn](Archive-Linux-Svn)
 

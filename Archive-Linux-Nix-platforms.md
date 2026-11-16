@@ -12,17 +12,11 @@ This is a tutorial on how to install MOHID in linux and derived other platforms.
 2. Subversion
 3. Intel Fortran 9 or greater
 
-*NOTE*: this article was written assuming the fortran compiler is *Intel*. If this is not the case then change where there is written "ifort" with the fortran compiler in use (ex: openf95, pgf90, g90, etc...). In particular, the MOHID code is found to build well with the [open64](https://github.com/Mohid-Water-Modelling-System/Mohid/blob/master/docs/manual/development/build/open64.md) fortran.
+*NOTE*: this article was written assuming the fortran compiler is *Intel*. If this is not the case then change where there is written "ifort" with the fortran compiler in use (ex: openf95, pgf90, g90, etc...). In particular, the MOHID code is found to build well with the [open64](Development-Build-Open64) fortran.
 
 #### HDF5 libraries
 
-To compile Mohid it is mandatory to have the HDF5 [
-
-$$
-1
-$$
-
-](http://hdf.ncsa.uiuc.edu/HDF5/) libraries compiled.
+To compile Mohid it is mandatory to have the HDF5 [\[1\]](http://hdf.ncsa.uiuc.edu/HDF5/) libraries compiled.
 
 ##### Extract from Codeplex
 
@@ -41,7 +35,7 @@ In HDF5's web page it is possible to obtain both binary distribuitions and the s
 > make install</code>
 ```
 
-Detailed information may be found in file ./release\_docs/INSTALL.
+Detailed information may be found in file ./release_docs/INSTALL.
 
 #### Zlib libraries
 
@@ -118,9 +112,9 @@ A:Here's a list of what could be causing these errors:
 
 A: Probably you have to rename
 
-GOTM**V**ariables\_in.**f90** ---> GOTM**v**ariables\_in.**f90**
+GOTM**V**ariables_in.**f90** ---> GOTM**v**ariables_in.**f90**
 
-GOTM**V**ariables\_out.**f90** ---> GOTM**v**ariables\_out.**f90**.
+GOTM**V**ariables_out.**f90** ---> GOTM**v**ariables_out.**f90**.
 
 This error shows up in linux because it's case-sensitive whereas windows isn't. Also, make sure that the extension is written in lower case.
 
@@ -133,5 +127,5 @@ A: Probably you need to specify to link against the libz.a library. Identify the
 - [Makefile](Building-Linux-Makefile)
 - [Mohid Makefile](Building-Linux-Mohid-makefile)
 - [ifort](Building-Linux-Ifort)
-- [open64](https://github.com/Mohid-Water-Modelling-System/Mohid/blob/master/docs/manual/development/build/open64.md)
+- [open64](Development-Build-Open64)
 

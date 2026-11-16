@@ -8,7 +8,7 @@ Module Sediment allows simulating the dynamics of sediments in natural systems u
 
 ## Main options
 
-In order to consider Module Sediment in [MOHID Water](Water-Mohid-water) simulations, the following keyword must be activated in the [Module Model](Water-Modules#module-model#module-model) input data file:
+In order to consider Module Sediment in [MOHID Water](Water-Mohid-water) simulations, the following keyword must be activated in the [Module Model](Water-Modules#module-model) input data file:
 
 ```
 SEDIMENT : 1
@@ -16,7 +16,7 @@ SEDIMENT : 1
 
 The options of Module Sediment are defined in the input file ([Sediment.dat](Input-Output-Sediment-dat)).
 
-The geometry of the sediment column is given in a different file ([SedimentGeometry.dat](Input-Output#sedimentgeometry-dat#sedimentgeometry-dat)).
+The geometry of the sediment column is given in a different file ([SedimentGeometry.dat](Input-Output#sedimentgeometry-dat)).
 
 Other modules must be modified: ([InterfaceSedimentWater.dat](Input-Output-Interfacesedimentwater-dat)) ([WaterProperties.dat](Input-Output-Waterproperties-dat)) ([Free Vertical Movement.dat](Input-Output-Free-vertical-movement-dat))
 

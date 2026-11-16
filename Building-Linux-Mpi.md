@@ -2,7 +2,7 @@
 
 # MPI
 
-Is an acronym standing for **Message Passing Interface**. MPI are programing directives which allow a program to launch child processes in different *nodes* (other computers) through the network and communicate between them. This allows [parallel processing](Development-Programming-Parallel-processing). To Build a MOHID project for MPI refer to [Compiling Mohid with MPI](https://github.com/Mohid-Water-Modelling-System/Mohid/blob/master/docs/manual/development/build/compiling-mohid-with-mpi.md).
+Is an acronym standing for **Message Passing Interface**. MPI are programing directives which allow a program to launch child processes in different *nodes* (other computers) through the network and communicate between them. This allows [parallel processing](Development-Programming-Parallel-processing). To Build a MOHID project for MPI refer to [Compiling Mohid with MPI](Development-Build-Compiling-mohid-with-mpi).
 
 ## MPICH
 
@@ -19,7 +19,7 @@ Is an acronym standing for **Message Passing Interface**. MPI are programing dir
 >make install
 ```
 
-- To compile Mohid in linux in MPI refer to [this wiki](https://github.com/Mohid-Water-Modelling-System/Mohid/blob/master/docs/manual/development/build/compiling-mohid-with-mpi.md).
+- To compile Mohid in linux in MPI refer to [this wiki](Development-Build-Compiling-mohid-with-mpi).
 - To compile any program in linux simply type
 
 ```
@@ -193,6 +193,6 @@ end
 
 - [Parallel processing](Development-Programming-Parallel-processing).
 - [Setup a MOHID simulation using MPI](Development-Setup-a-mohid-simulation-using-mpi).
-- [Compiling Mohid with MPI](https://github.com/Mohid-Water-Modelling-System/Mohid/blob/master/docs/manual/development/build/compiling-mohid-with-mpi.md).
+- [Compiling Mohid with MPI](Development-Build-Compiling-mohid-with-mpi).
 - [MPIConfig.dat](Water-Mpiconfig-dat).
 

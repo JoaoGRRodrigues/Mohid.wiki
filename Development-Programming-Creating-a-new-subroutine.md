@@ -4,7 +4,7 @@
 
 In order to create a new subroutine in a module, be sure to maintain the [alignment rules](Development-Programming-Code-alignment) as well as declare it at the top of the **MODULE**.
 
-Place your subroutine in the module in the correspondent part ([Constructor](Development-Programming-Constructor), [Selector](Development-Programming-Selector), [Modifier](Development-Programming#modifier#modifier) or [Destructor](Development-Programming#destructor#destructor)).
+Place your subroutine in the module in the correspondent part ([Constructor](Development-Programming-Constructor), [Selector](Development-Programming-Selector), [Modifier](Development-Programming#modifier) or [Destructor](Development-Programming#destructor)).
 
 In great majority of subroutines, variables are passed as arguments; variables are accessed from other modules and variables are local to that subroutine. Thus, one shall organize the subroutine variables declaration zone in the following way:
 

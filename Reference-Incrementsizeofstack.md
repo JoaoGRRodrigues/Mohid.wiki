@@ -35,5 +35,5 @@ for /F %%i in (indexes.txt) do (
 - [Stacksize](Development-Programming-Stacksize)
 - [Dumpbin](Building-Windows-Dumpbin)
 - [Editbin](Development-Programming-Editbin)
-- [Stack overflow](https://github.com/Mohid-Water-Modelling-System/Mohid/blob/master/docs/manual/development/build/stack-overflow.md)
+- [Stack overflow](Development-Build-Stack-overflow)
 

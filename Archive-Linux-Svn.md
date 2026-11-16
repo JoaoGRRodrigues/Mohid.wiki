@@ -18,8 +18,8 @@ The official repository is at the [Codeplex](Archive-Web-Codeplex).
 
 To quickly download the code please install a gui client. Choose your flavour:
 
-- [RapidSvn](Tools-Rapidsvn), very similar environment to source-safe, for windows, linux and mac.
-- [TortoiseSvn](Tools-Tortoisesvn), elegantly inserts itself into your windows explorer environment (windows only).
+- [RapidSvn](Archive-Web-Rapidsvn), very similar environment to source-safe, for windows, linux and mac.
+- [TortoiseSvn](Archive-Windows-Tortoisesvn), elegantly inserts itself into your windows explorer environment (windows only).
 
 ## Syntax
 

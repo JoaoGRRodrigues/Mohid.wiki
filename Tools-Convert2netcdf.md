@@ -4,7 +4,7 @@
 
 ## Overview
 
-**Convert2netcdf** is a tool to convert MOHID results files written in [HDF5](Tools-Hdf5) format into [netcdf](Archive-Linux-Netcdf). This tool makes use of [ModuleNETCDF](Water-Modules-Modulenetcdf) (under development and to be included in [MOHID Base 1](Water#mohid-base-1#mohid-base-1)). Optionally, you can extract only specified datasets.
+**Convert2netcdf** is a tool to convert MOHID results files written in [HDF5](Tools-Hdf5) format into [netcdf](Archive-Linux-Netcdf). This tool makes use of [ModuleNETCDF](Water-Modules-Modulenetcdf) (under development and to be included in [MOHID Base 1](Water#mohid-base-1)). Optionally, you can extract only specified datasets.
 
 ## Input data file
 

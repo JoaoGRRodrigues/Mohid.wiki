@@ -10,7 +10,7 @@ In order to run a simulation using MPI in MOHID you must fulfill the following r
 
 1. These instructions are specific of a MOHID application running under the MS Windows.
 2. Remember this can only be applied if you have at least one nested domain.
-3. Make sure you have an executable file which was compiled together with MPI libraries and is able to be run in parallel. Learn more on [compiling Mohid with MPI](https://github.com/Mohid-Water-Modelling-System/Mohid/blob/master/docs/manual/development/build/compiling-mohid-with-mpi.md).
+3. Make sure you have an executable file which was compiled together with MPI libraries and is able to be run in parallel. Learn more on [compiling Mohid with MPI](Development-Build-Compiling-mohid-with-mpi).
 4. In order to take advantage of the [parallel processing](Development-Programming-Parallel-processing) features make sure you have one processor available for each domain and sub-domains coupled in your simulation.
 5. Make sure that you have installed MPICH 2.0.x (download [here](http://www.mcs.anl.gov/research/projects/mpich2/))in each PC available for the simulation. To make sure MPICH is installed correctly and working properly, go to MS Windows Task Manager and look for a service called **mdm.exe**. In addition you should also follow all the instructions provided during the MPICH installation. Make sure that you've added MPICH installation folder to the PATH environmental variable. Just go to Control Panel -> System -> Advanced -> Environmental Variables. In the "System Variables" select the PATH variable and press Edit. Then add to the end of the string "C:\\Program Files\\MPICH2\\bin", which is the path to where the mpirun.exe is installed. You need to install MPICH in every computer that you which to use. You may need to restart the computers after the installation, in order to get everything running.
 6. Since October 2018, MOHID is prepared to run with Microsoft MPI (download Microsoft MPI v10 [here](https://www.microsoft.com/en-us/download/details.aspx?id=57467)).
@@ -61,8 +61,8 @@ In the example below we are using 6 processors, 1 for the upper level domain and
 ### Requirements
 
 1. Remember this can only be applied if you have at least one nested domain.
-2. Make sure you have an executable file which was compiled together with MPI libraries and is able to be run in parallel. Learn more on [compiling Mohid with MPI](https://github.com/Mohid-Water-Modelling-System/Mohid/blob/master/docs/manual/development/build/compiling-mohid-with-mpi.md).
+2. Make sure you have an executable file which was compiled together with MPI libraries and is able to be run in parallel. Learn more on [compiling Mohid with MPI](Development-Build-Compiling-mohid-with-mpi).
 3. In order to take advantage of the [parallel processing](Development-Programming-Parallel-processing) features make sure you have one processor available for each domain and sub-domains coupled in your simulation.
-4. Make sure that you have installed the smpd daemon. Refer to the linux instructions in [compiling Mohid with MPI](https://github.com/Mohid-Water-Modelling-System/Mohid/blob/master/docs/manual/development/build/compiling-mohid-with-mpi.md).
+4. Make sure that you have installed the smpd daemon. Refer to the linux instructions in [compiling Mohid with MPI](Development-Build-Compiling-mohid-with-mpi).
 5. Add in the Bathymetry data file the keyword HALOPOINTS : 3 in the domains whose bathymetries would be decomposed in MPI domains
 

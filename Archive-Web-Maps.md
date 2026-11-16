@@ -8,7 +8,7 @@
 
 ### See also
 
-- Mohid [calendar](Tools-GUI-Calendar)
+- Mohid [calendar](Archive-Web-Calendar)
 
 ## External references
 

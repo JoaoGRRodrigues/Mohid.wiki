@@ -4,7 +4,7 @@
 
 ## Overview
 
-SURFACE\_OUTPUT\_TIME is a [keyword](Input-Output-Keywords-Keywords) which is used to identify the frequency of results outputs in [HDF5](Tools-Hdf5) format **for the surface layer**. It must be defined in the [Hydrodynamic](Water-Modules-Hydrodynamic) file.
+SURFACE_OUTPUT_TIME is a [keyword](Input-Output-Keywords-Keywords) which is used to identify the frequency of results outputs in [HDF5](Tools-Hdf5) format **for the surface layer**. It must be defined in the [Hydrodynamic](Water-Modules-Hydrodynamic) file.
 
 ## Usage
 
@@ -41,7 +41,7 @@ Here is a list of modules in which this keyword can be used in the correspondent
 
 Here's a list of related keywords
 
-- [OUTPUT\_TIME](Input-Output-Keywords-Output-time)
-- [RESTART\_FILE\_OUTPUT\_TIME](Input-Output-Keywords-Restart-file-output-time)
-- [RESTART\_FILE\_OVERWRITE](Input-Output-Keywords-Restart-file-overwrite)
+- [OUTPUT_TIME](Input-Output-Keywords-Output-time)
+- [RESTART_FILE_OUTPUT_TIME](Input-Output-Keywords-Restart-file-output-time)
+- [RESTART_FILE_OVERWRITE](Input-Output-Keywords-Restart-file-overwrite)
 
